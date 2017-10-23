@@ -1,4 +1,4 @@
-- [Documentation](https://github.com/FirstBuild/DryAgeMeat/wiki)
+- [Documentation](https://github.com/FirstBuild/DryAgeMeat/wiki/Project-Wiki)
     - [Electronics]()
     - [Software]()
         - [Function]()
