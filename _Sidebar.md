@@ -1,4 +1,5 @@
 - [Documentation](https://github.com/FirstBuild/DryAgeMeat/wiki)
     - [Electronics](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics)
+        - [Block Diagram](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#system-block-diagram)
     - [Software](https://github.com/FirstBuild/DryAgeMeat/wiki/Software)
-        - [Function]()
+        - [Block Diagram](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#system-block-diagram)
