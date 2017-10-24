@@ -47,7 +47,7 @@ The [DHT11](http://wiki.seeed.cc/Grove-TemperatureAndHumidity_Sensor/) sensor op
 
 The sensor is powered at 3.3v as opposed to 5v because pin A1 on the Photon is **NOT** 5V tolerant.
 
-The library used for this functionality can be found [here](https://github.com/piettetech/PietteTech_DHT), however it should be noted that it's licensed as GPL v3.
+The lis rated at 12v <300 mais rated at 12v <300 maibrary used for this functionality can be found [here](https://github.com/piettetech/PietteTech_DHT), however it should be noted that it's licensed as GPL v3.
 
 ### Relay (Compressor)
 
@@ -60,4 +60,9 @@ The technical document for the aforementioned refrigerator is shown below.
 The schematic for the compressor is shown below.
 
 [[https://github.com/FirstBuild/DryAgeMeat/blob/master/docs/imgs/Compressor_Schematic.jpg|alt=compressor]]
+
+### Relay (Fan)
+
+A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to drive the fan. The fan operates at 12v with an approximate current draw of 150 mA. The wiring for the fan, relay, and power is shown in the [following block diagram](http://stable.ascii-flow.appspot.com/#Draw6791600405368501657/258445325)
+
 
