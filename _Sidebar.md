@@ -1,5 +1,8 @@
 - [Documentation](https://github.com/FirstBuild/DryAgeMeat/wiki)
     - [Electronics](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics)
         - [Block Diagram](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#system-block-diagram)
+        - [Components](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#components)
+            - [Humidity Sensor (DHT11)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#humidity-sensor-dht11)
+            - [Relay (Compressor)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#relay-compressor)
     - [Software](https://github.com/FirstBuild/DryAgeMeat/wiki/Software)
         - [Block Diagram](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#system-block-diagram)
