@@ -35,3 +35,13 @@ The electronics called for complete control of the refrigerator, which includes 
              |  - Humidity (Rel. Hum.)|
              |  - Ambient Temp.       |
              +------------------------+
+
+## Components
+
+### Humidity Sensor (DHT11)
+
+The [DHT11](http://wiki.seeed.cc/Grove-TemperatureAndHumidity_Sensor/) sensor operates at 3.3v within the circuit, and as such a dedicated 3.3v wire from the Particle Shield Shield powers a spliced wire in the 4 wire Grove connector. Due to the nature of the sensor, a direct connection between the sensor and the Particle photon is required because both the onboard TXB0108PWR voltage translator and 74ABT125 buffer disrupted or impeded communication.
+
+The sensor is powered at 3.3v as opposed to 5v because pin A1 on the Photon is **NOT** 5V tolerant.
+
+The library used for this functionality can be found [here](https://github.com/piettetech/PietteTech_DHT), however it should be noted that it's licensed as GPL v3.
