@@ -12,33 +12,35 @@ The electronics called for complete control of the refrigerator, which includes 
 
 ## System Block Diagram
 
+                                                    +--------------+
+                                    +-------------->|LEDs_Neopixels|
+    +----------------+              |               +--------------+
+    |Relay_Compressor+-----------+  |
+    +----------------+           |  |
+                                 |  |
+                                 |  |                 (Serial TX) +-----------------+
+    +----------+                 v  |               +-------------+OpenScale Weight |
+    | Relay_Fan+-------------->+-+--+-+             v             |Sensor           |
+    +----------+               |Photon|     +-------------+       |-----------------|
+                               +---+--+<---+| Multiplexer |       |- Ambient Temp.  |
+                               ^   ^        | 74HC4051    |       |- Weight in lbs. |
+    +-------------+            |   |        +-------------+       +-----------------+
+    | Switch_Door +------------+   |                ^
+    +-------------+                |                |
+                                   |                | (Serial TX) +-----------------+
+                                   |                +-------------+Probe_Temp (PSOC)|
+    +------------------------+     |                              |-----------------|
+    | Humidity_Sensor_DHT11  +-----+                              | - Meat Temp.    |
+    |------------------------|                                    +-----------------+
+    |  - Humidity (Rel. Hum.)|
+    |  - Ambient Temp.       |
+    +------------------------+
 
-                                                       +--------------+
-                                       +-------------->|LEDs_Neopixels|
-       +----------------+              |               +--------------+
-       |Relay_Compressor+-----------+  |
-       +----------------+           |  |
-                                    |  |
-                                    |  |                 (Serial TX) +-----------------+
-       +----------+                 v  |               +-------------+OpenScale Weight |
-       | Relay_Fan+-------------->+-+--+-+             v             |Sensor           |
-       +----------+               |Photon|     +-------------+       |-----------------|
-                                  +---+--+<---+| Multiplexer |       |- Ambient Temp.  |
-                                  ^   ^        | 74HC4051    |       |- Weight in lbs. |
-       +-------------+            |   |        +-------------+       +-----------------+
-       | Switch_Door +------------+   |                ^
-       +-------------+                |                |
-                                      |                | (Serial TX) +-----------------+
-                                      |                +-------------+Probe_Temp (PSOC)|
-       +------------------------+     |                              |-----------------|
-       | Humidity_Sensor_DHT11  +-----+                              | - Meat Temp.    |
-       |------------------------|                                    +-----------------+
-       |  - Humidity (Rel. Hum.)|
-       |  - Ambient Temp.       |
-       +------------------------+
+## Components
 
-The link to the diagram above can be found [here](http://stable.ascii-flow.appspot.com/#Draw6095116305947260765/163830650).
+### Humidity Sensor (DHT11)
 
+The [DHT11](http://wiki.seeed.cc/Grove-TemperatureAndHumidity_Sensor/) sensor operates at 3.3v within the circuit, and as such a dedicated 3.3v wire from the Particle Shield Shield powers a spliced wire in the 4 wire Grove connector. Due to the nature of the sensor, a direct connection between the sensor and the Particle photon is required because both the onboard TXB0108PWR voltage translator and 74ABT125 buffer disrupted or impeded communication.
 ## Components
 
 ### Humidity Sensor (DHT11)
@@ -47,7 +49,7 @@ The [DHT11](http://wiki.seeed.cc/Grove-TemperatureAndHumidity_Sensor/) sensor op
 
 The sensor is powered at 3.3v as opposed to 5v because pin A1 on the Photon is **NOT** 5V tolerant.
 
-The lis rated at 12v <300 mais rated at 12v <300 maibrary used for this functionality can be found [here](https://github.com/piettetech/PietteTech_DHT), however it should be noted that it's licensed as GPL v3.
+The library used for this functionality can be found [here](https://github.com/piettetech/PietteTech_DHT), however it should be noted that it's licensed as GPL v3.
 
 ### Relay (Compressor)
 
