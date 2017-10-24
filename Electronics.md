@@ -68,3 +68,22 @@ The schematic for the compressor is shown below.
 A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to drive the fan. The fan operates at 12v with an approximate current draw of 150 mA. The wiring for the fan, relay, and power is shown in the [following block diagram](http://stable.ascii-flow.appspot.com/#Draw6791600405368501657/258445325)
 
 
+
+
+
+                                                       +--------------------+
+                                                       |     Particle Shield|
+                                                       |              Shield|
+              +--------------+                         |                    |
+              |   Relay      |                         +--------------------+
+              |--------------|          +--------------+ 12v VIN            |
+              |      NO      |+---------+              |                    |
+              |              |                         |                    |
+              |      COM     +------+       +----------+ GND                |
+              +--------------+      |       |          +--------------------+
+                                  +-+-------+--+
+                                  |12v     GND |
+                                  |------------|
+                                  |    Fan     |
+                                  |            |
+                                  +------------+
