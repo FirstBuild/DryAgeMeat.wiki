@@ -90,3 +90,13 @@ A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to d
                                   |------------|
                                   |    Fan     |
                                   +------------+
+
+### Lights (Neopixels)
+
+A Neopixel led strip was used for lighting. 5V and GND is independently provided via dedicated 5V 4A power supply.
+
+The library used to drive the Neopixels can be found [here](https://github.com/technobly/Particle-NeoPixel).
+
+It is important to note that this library is licensed LGPL.
+
+The TXB0108PWR voltage translator on the Particle Shield Shield is sufficient in translating 3.3v communication from the Photon to the 5v Neopixel data lines.  
