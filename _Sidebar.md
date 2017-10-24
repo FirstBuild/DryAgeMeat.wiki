@@ -6,5 +6,6 @@
             - [Relay (Compressor)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#relay-compressor)
             - [Relay (Fan)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#relay-fan)
             - [Lights (Neopixels)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#lights-neopixels)
+            - [Weight Sensor (OpenScale)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#weight-sensor-openscale)
     - [Software](https://github.com/FirstBuild/DryAgeMeat/wiki/Software)
         - [Block Diagram](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#system-block-diagram)
