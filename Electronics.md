@@ -112,5 +112,11 @@ Note: The BaudRate is set to 57600.
 
 Data is sent serially from the OpenScale board in the following format.
 
-Timestamp (ms), weight (lbs), weight unit (kg/lbs), ambient temp
+Timestamp (ms), weight (lbs), weight unit (kg/lbs), ambient temp.
+
+### Probe (Thermistor/PSOC)
+
+The meat probe is a GE Appliances standard part. A Cypress PSOC has been programed to send a temperature (F) reading over Serial at a 57600 baud rate every 500ms.  
+
+Similar to the weight sensor, the RX line from the PSOC is tied to the TX line from the Particle Shield Shield. The TX line from the PSOC is connected to the multiplexer. 
 
