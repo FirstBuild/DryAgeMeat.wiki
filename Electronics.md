@@ -45,3 +45,7 @@ The [DHT11](http://wiki.seeed.cc/Grove-TemperatureAndHumidity_Sensor/) sensor op
 The sensor is powered at 3.3v as opposed to 5v because pin A1 on the Photon is **NOT** 5V tolerant.
 
 The library used for this functionality can be found [here](https://github.com/piettetech/PietteTech_DHT), however it should be noted that it's licensed as GPL v3.
+
+### Relay (Compressor)
+
+A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to drive the compressor. At the time this section has been written (10-24-17), a 'wine chiller' refrigerator was retrofitted for this prototype. It is assumed that the two wires attached to the relay terminals are to line and to the compressor. The latter should be connected to neutral, however this is speculation. This circuit can be verified by looking at the circuit diagram shown on the refrigerator. 
