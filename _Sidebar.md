@@ -8,5 +8,6 @@
             - [Lights (Neopixels)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#lights-neopixels)
             - [Weight Sensor (OpenScale)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#weight-sensor-openscale)
             - [Probe (Thermistor/PSOC)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#probe-thermistor-psoc)
+            - [Multiplexer (74HC4051)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#multiplexer-74HC4051)
     - [Software](https://github.com/FirstBuild/DryAgeMeat/wiki/Software)
         - [Block Diagram](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#system-block-diagram)
