@@ -49,3 +49,12 @@ The library used for this functionality can be found [here](https://github.com/p
 ### Relay (Compressor)
 
 A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to drive the compressor. At the time this section has been written (10-24-17), a 'wine chiller' refrigerator was retrofitted for this prototype. It is assumed that the two wires attached to the relay terminals are to line and to the compressor. The latter should be connected to neutral, however this is speculation. This circuit can be verified by looking at the circuit diagram shown on the refrigerator. 
+
+The technical document for the aforementioned refrigerator is shown below. 
+
+[[https://github.com/FirstBuild/DryAgeMeat/blob/master/docs/imgs/Refrigerator_Technical.jpg|alt=technical]]
+
+The schematic for the compressor is shown below.
+
+[[https://github.com/FirstBuild/DryAgeMeat/blob/master/docs/imgs/Compressor_Schematic.jpg|alt=compressor]]
+
