@@ -95,3 +95,22 @@ The library used to drive the Neopixels can be found [here](https://github.com/t
 It is important to note that this library is licensed LGPL.
 
 The TXB0108PWR voltage translator on the Particle Shield Shield is sufficient in translating 3.3v communication from the Photon to the 5v Neopixel data lines.  
+
+### Weight Sensor (OpenScale)
+
+OpenScale is an all-in-one solution for measuring load on various load cells. A detailed explanation can be found [here](https://learn.sparkfun.com/tutorials/openscale-applications-and-hookup-guide?_ga=2.229212636.192980314.1504280652-889343761.1503517225). The Photon receives data via Serial through the 74HC4051 multiplexer. The RX line from the OpenScale board is tied to TX from the Particle Shield Shield.
+
+Note: Two other wires are tied to the TX line from the Particle Shield Shield. This is to simplify wiring to and from the collection of serial devices. 
+
+The TX line from the OpenScale board leads to the multiplexer, which leads to an input pin on the Particle Shield Shield. 
+
+There are four load cells soldered onto the OpenScale board, specifically on the 'Combinator' area of the board. Resistive load is measured as a whole, meaning that all the load cell resistances are combined before calculating weight. This leads to variances in weight accuracy even after calibration, especially if the object in question is not placed exactly where the calibration weight was previously placed. 
+
+Amplifiying and calculating each load cell individual would eliminate this problem mentioned above. At this time, this solution has not been implemented. 
+
+Note: The BaudRate is set to 57600. 
+
+Data is sent serially from the OpenScale board in the following format.
+
+Timestamp (ms), weight (lbs), weight unit (kg/lbs), ambient temp
+
