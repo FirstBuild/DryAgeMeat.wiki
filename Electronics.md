@@ -13,8 +13,6 @@ The electronics called for complete control of the refrigerator, which includes 
 ## System Block Diagram
 
 
-
-
                                                        +--------------+
                                        +-------------->|LEDs_Neopixels|
        +----------------+              |               +--------------+
@@ -38,6 +36,8 @@ The electronics called for complete control of the refrigerator, which includes 
        |  - Humidity (Rel. Hum.)|
        |  - Ambient Temp.       |
        +------------------------+
+
+The link to the diagram above can be found [here](http://stable.ascii-flow.appspot.com/#Draw6095116305947260765/163830650).
 
 ## Components
 
