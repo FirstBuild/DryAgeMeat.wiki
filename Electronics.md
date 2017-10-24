@@ -53,7 +53,7 @@ The library used for this functionality can be found [here](https://github.com/p
 
 ### Relay (Compressor)
 
-A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to drive the compressor. At the time this section has been written (10-24-17), a 'wine chiller' refrigerator was retrofitted for this prototype. It is assumed that the two wires attached to the relay terminals are to line and to the compressor. The latter should be connected to neutral, however this is speculation. This circuit can be verified by looking at the circuit diagram shown on the refrigerator. 
+A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to drive the compressor. At this time of development (10-24-17), a 'wine chiller' refrigerator was retrofitted for this prototype. It is assumed that the two wires attached to the relay terminals are to line and the compressor. This can be verified by looking at the circuit diagram shown on the refrigerator. 
 
 The technical document for the aforementioned refrigerator is shown below. 
 
@@ -65,7 +65,7 @@ The schematic for the compressor is shown below.
 
 ### Relay (Fan)
 
-A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to drive the fan. The fan operates at 12v with an approximate current draw of 150 mA. The wiring for the fan, relay, and power is shown in the [following block diagram](http://stable.ascii-flow.appspot.com/#Draw6791600405368501657/258445325).
+A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to drive the fan. The fan operates at 12v with an approximate current draw of 150~ mA. The wiring for the fan, relay, and power is shown in the [following block diagram](http://stable.ascii-flow.appspot.com/#Draw6791600405368501657/258445325).
 
 
 
@@ -89,25 +89,25 @@ A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to d
 
 ### Lights (Neopixels)
 
-A Neopixel led strip was used for lighting. 5V and GND is independently provided via dedicated 5V 4A power supply.
+A Neopixel led strip was used for lighting. 5V and GND is independently provided via a 5V 4A power supply.
 
 The library used to drive the Neopixels can be found [here](https://github.com/technobly/Particle-NeoPixel).
 
-It is important to note that this library is licensed LGPL.
+It is important to note that this library is licensed as LGPL.
 
 The TXB0108PWR voltage translator on the Particle Shield Shield is sufficient in translating 3.3v communication from the Photon to the 5v Neopixel data lines.  
 
 ### Weight Sensor (OpenScale)
 
-OpenScale is an all-in-one solution for measuring load on various load cells. A detailed explanation can be found [here](https://learn.sparkfun.com/tutorials/openscale-applications-and-hookup-guide?_ga=2.229212636.192980314.1504280652-889343761.1503517225). The Photon receives data via Serial through the 74HC4051 multiplexer. The RX line from the OpenScale board is tied to TX from the Particle Shield Shield.
+OpenScale is an open source, all-in-one solution for measuring load on various load cells. A detailed explanation can be found [here](https://learn.sparkfun.com/tutorials/openscale-applications-and-hookup-guide?_ga=2.229212636.192980314.1504280652-889343761.1503517225). The Photon receives data via Serial through the 74HC4051 multiplexer. The RX line from the OpenScale board is tied to TX from the Particle Shield Shield.
 
 Note: Two other wires are tied to the TX line from the Particle Shield Shield. This is to simplify wiring to and from the collection of serial devices. 
 
 The TX line from the OpenScale board leads to the multiplexer, which leads to an input pin on the Particle Shield Shield. 
 
-There are four load cells soldered onto the OpenScale board, specifically on the 'Combinator' area of the board. Resistive load is measured as a whole, meaning that all the load cell resistances are combined before calculating weight. This leads to variances in weight accuracy even after calibration, especially if the object in question is not placed exactly where the calibration weight was previously placed. 
+There are four load cells soldered onto the OpenScale board, specifically on the 'Combinator' area of the board. Resistive load is measured holistically, meaning that the combined load cell resistances is used to when calculating weight. This leads to variances in weight accuracy even after calibration, especially if the object in question is not placed **exactly** where the calibration weight was previously placed. 
 
-Amplifiying and calculating each load cell individual would eliminate this problem mentioned above. At this time, this solution has not been implemented. 
+Amplifying and calculating each load cell individually would eliminate this problem mentioned above. At this time, that solution has not been implemented. 
 
 Note: The BaudRate is set to 57600. 
 
@@ -117,7 +117,9 @@ Timestamp (ms), weight (lbs), weight unit (kg/lbs), ambient temp.
 
 ### Probe (Thermistor/PSOC)
 
-The meat probe is a GE Appliances standard part. A Cypress PSOC has been programed to send a temperature (F) reading over Serial at a 57600 baud rate every 500ms.  
+The meat probe is a GE Appliances standard part. A Cypress PSOC has been programed to send a temperature (F) reading over Serial at a 57600 baud rate every 500ms. The code may be found [here](https://github.com/FirstBuild/DryAgeMeat/tree/master/PSOC_Config).
+
+Note: This programed in a Windows environment.
 
 Similar to the weight sensor, the RX line from the PSOC is tied to the TX line from the Particle Shield Shield. The TX line from the PSOC is connected to the multiplexer. 
 
@@ -127,7 +129,7 @@ Refer to the Wiring Diagram in the Assembly section for further information abou
 
 ### Multiplexer (74HC4051)
 
-This multiplexer switches around the various TX lines from any attached Serial devices. This part is found on [Sparkfun](https://www.sparkfun.com/products/13906).
+This multiplexer switches among the various TX lines from the attached Serial devices. This part is found on [Sparkfun](https://www.sparkfun.com/products/13906).
 
 Refer to the Wiring Diagram in the Assembly section for further information about connections.
 
