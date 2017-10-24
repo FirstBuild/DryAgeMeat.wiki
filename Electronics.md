@@ -45,11 +45,6 @@ The block diagram above can be found [here](http://stable.ascii-flow.appspot.com
 ### Humidity Sensor (DHT11)
 
 The [DHT11](http://wiki.seeed.cc/Grove-TemperatureAndHumidity_Sensor/) sensor operates at 3.3v within the circuit, and as such a dedicated 3.3v wire from the Particle Shield Shield powers a spliced wire in the 4 wire Grove connector. Due to the nature of the sensor, a direct connection between the sensor and the Particle photon is required because both the onboard TXB0108PWR voltage translator and 74ABT125 buffer disrupted or impeded communication.
-## Components
-
-### Humidity Sensor (DHT11)
-
-The [DHT11](http://wiki.seeed.cc/Grove-TemperatureAndHumidity_Sensor/) sensor operates at 3.3v within the circuit, and as such a dedicated 3.3v wire from the Particle Shield Shield powers a spliced wire in the 4 wire Grove connector. Due to the nature of the sensor, a direct connection between the sensor and the Particle photon is required because both the onboard TXB0108PWR voltage translator and 74ABT125 buffer disrupted or impeded communication.
 
 The sensor is powered at 3.3v as opposed to 5v because pin A1 on the Photon is **NOT** 5V tolerant.
 
