@@ -121,8 +121,14 @@ The meat probe is a GE Appliances standard part. A Cypress PSOC has been program
 
 Similar to the weight sensor, the RX line from the PSOC is tied to the TX line from the Particle Shield Shield. The TX line from the PSOC is connected to the multiplexer. 
 
+Refer to the Wiring Diagram in the Assembly section for further information about connections.
+
+[[https://github.com/FirstBuild/DryAgeMeat/blob/master/docs/imgs/Probe_PSOC.jpg|alt=psoc]]
+
 ### Multiplexer (74HC4051)
 
 This multiplexer switches around the various TX lines from any attached Serial devices. This part is found on [Sparkfun](https://www.sparkfun.com/products/13906).
 
 Refer to the Wiring Diagram in the Assembly section for further information about connections.
+
+[[https://github.com/FirstBuild/DryAgeMeat/blob/master/docs/imgs/Multiplexer.jpg|alt=multiplexer]]
