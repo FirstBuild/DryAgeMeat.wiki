@@ -38,7 +38,7 @@ The electronics called for complete control of the refrigerator, which includes 
 
 The block diagram above can be found [here](http://stable.ascii-flow.appspot.com/#Draw6095116305947260765/163830650).
 
-[[https://github.com/FirstBuild/DryAgeMeat/blob/master/docs/imgs/Overall_Layout.jpg|alt=circuit]
+[[https://github.com/FirstBuild/DryAgeMeat/blob/master/docs/imgs/Overall_Layout.jpg|alt=circuit]]
 
 ## Components
 
