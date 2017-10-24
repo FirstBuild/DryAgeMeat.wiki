@@ -36,6 +36,8 @@ The electronics called for complete control of the refrigerator, which includes 
     |  - Ambient Temp.       |
     +------------------------+
 
+The block diagram above can be found [here](http://stable.ascii-flow.appspot.com/#Draw6095116305947260765/163830650).
+
 ## Components
 
 ### Humidity Sensor (DHT11)
@@ -65,7 +67,7 @@ The schematic for the compressor is shown below.
 
 ### Relay (Fan)
 
-A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to drive the fan. The fan operates at 12v with an approximate current draw of 150 mA. The wiring for the fan, relay, and power is shown in the [following block diagram](http://stable.ascii-flow.appspot.com/#Draw6791600405368501657/258445325)
+A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to drive the fan. The fan operates at 12v with an approximate current draw of 150 mA. The wiring for the fan, relay, and power is shown in the [following block diagram](http://stable.ascii-flow.appspot.com/#Draw6791600405368501657/258445325).
 
 
 
