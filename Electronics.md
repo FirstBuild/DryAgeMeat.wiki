@@ -73,8 +73,7 @@ A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to d
 
                                                        +--------------------+
                                                        |     Particle Shield|
-                                                       |              Shield|
-              +--------------+                         |                    |
+              +--------------+                         |              Shield|
               |   Relay      |                         +--------------------+
               |--------------|          +--------------+ 12v VIN            |
               |      NO      |+---------+              |                    |
@@ -83,7 +82,7 @@ A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to d
               +--------------+      |       |          +--------------------+
                                   +-+-------+--+
                                   |12v     GND |
+                                  |            |
                                   |------------|
                                   |    Fan     |
-                                  |            |
                                   +------------+
