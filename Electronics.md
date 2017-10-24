@@ -8,6 +8,7 @@ The electronics called for complete control of the refrigerator, which includes 
 - **Lights (Neopixels)**: RGB LEDs for various degrees of lighting in the refrigerator.
 - **Weight Sensor (OpenScale sensor)**: A weight sensor (lbs.) to weigh the meat load over time and also provides ambient temperature. 
 - **Probe (Thermistor/PSOC)**: The meat probe (thermistor) sends its voltage readings to a PSOC, which then sends this temperature (F) reading over serial to the Particle Photon.
+- **Multiplexer (74HC4051)**: The multiplexer switches among the various Serial TX lines from various Serial devices to the Photon's RX pin. This part is sourced from SparkFun and can be found [here](https://www.sparkfun.com/products/13906).
 
 
 ## System Block Diagram
@@ -120,3 +121,8 @@ The meat probe is a GE Appliances standard part. A Cypress PSOC has been program
 
 Similar to the weight sensor, the RX line from the PSOC is tied to the TX line from the Particle Shield Shield. The TX line from the PSOC is connected to the multiplexer. 
 
+### Multiplexer (74HC4051)
+
+This multiplexer switches around the various TX lines from any attached Serial devices. This part is found on [Sparkfun](https://www.sparkfun.com/products/13906).
+
+Refer to the Wiring Diagram in the Assembly section for further information about connections.
