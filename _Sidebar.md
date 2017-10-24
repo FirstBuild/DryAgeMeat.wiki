@@ -11,3 +11,6 @@
       - [Multiplexer (74HC4051)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#multiplexer-74hc4051)
   - [Software](https://github.com/FirstBuild/DryAgeMeat/wiki/Software)
     - [Block Diagram](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#system-block-diagram)
+  - [UI Interface](https://github.com/FirstBuild/DryAgeMeat/wiki/UI-Display-and-Interface)
+    - [Manga Screen](https://github.com/FirstBuild/DryAgeMeat/wiki/UI-Display-and-Interface#manga-screen)
+    - [Raspberry Pi 3](https://github.com/FirstBuild/DryAgeMeat/wiki/UI-Display-and-Interface#raspberry-pi-3)
