@@ -8,6 +8,8 @@ Data Publishing: Data is transmitted to AWS through Particle Cloud using a webho
 
 Environment State Management: There are three environmental variables to manage with an additional three devices that are dependent with them: humidity, ambient temperature, and door state. 
 
+Remote Device Control: Coming soon....
+
 ## Block Diagram
 
 
@@ -62,4 +64,4 @@ The webhook contains all the necessary information to forward the dataset under 
 
 For more information about how webhooks operate in the Particle ecosystem, refer to the [webhook reference manual](https://docs.particle.io/reference/webhooks/#webhook-properties).
 
-
+When API Gateway receives a POST request packaged with relevant data from Particle Cloud, the API key in the request is validated for authorization. Afterwards, the data is sent to a Lambda function, which processes the data and stores it into the corresponding DynamoDB table. 
