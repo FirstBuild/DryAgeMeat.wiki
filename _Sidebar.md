@@ -9,6 +9,7 @@
       - [Weight Sensor (OpenScale)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#weight-sensor-openscale)
       - [Probe (Thermistor/PSOC)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#probe-thermistorpsoc)
       - [Multiplexer (74HC4051)](https://github.com/FirstBuild/DryAgeMeat/wiki/Electronics#multiplexer-74hc4051)
+    - [Assembly](https://github.com/FirstBuild/DryAgeMeat/wiki/Logic-Controller-Electronics-Assembly)
   - [Software](https://github.com/FirstBuild/DryAgeMeat/wiki/Software)
     - [Block Diagram](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#system-block-diagram)
   - [UI Interface](https://github.com/FirstBuild/DryAgeMeat/wiki/UI-Display-and-Interface)
