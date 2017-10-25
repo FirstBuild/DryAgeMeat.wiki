@@ -6,14 +6,14 @@ The following diagram depicts the wiring and pinouts of the logic controller.
 
 This pin mapping may be found [here](https://docs.particle.io/datasheets/particle-shields/#shield-shield-pin-mapping). 
 
-To avoid confusion when comparing the wiring diagram and the pins listed in the source code, the Particle Shield Shield will be used to describe the connections amongst the various peripherals. Refer to the Particle Shield Shield pin mapping in the hyperlink above for further detail. 
+To avoid confusion when comparing the wiring diagram and the pins listed in the source code, the Particle Shield Shield will be used to describe the connections amongst the various peripherals. Refer to the Particle Shield Shield pin mapping in the hyperlink above for further details. 
 
 ## "Main Board" Wiring Diagram
 
     ---Abbreviations---
 
-    G_5V   -- 5V found on Grove Base Shield via Grove connector, provided by Shield Shield
-    G_GND  -- GND found on Grove Base Shield via Grove connector, provided by Shield Shield
+    G_5V   -- 5V found on Grove Base Shield, provided by Shield Shield
+    G_GND  -- GND found on Grove Base Shield, provided by Shield Shield
     I_5V   -- 5V provided through a dedicated 5V 4A power supply
     I_GND  -- GND provided through a dedicated 5V 4A power supply
     S_3.3V -- 3.3V provided from Particle Shield Shield
@@ -106,8 +106,9 @@ To avoid confusion when comparing the wiring diagram and the pins listed in the 
            TX_LINE +------+-----------------+                    +-------------+
                         RX
 
-*** (1) *** - Refer to the fan relay wiring diagram for details. 
-*** (2) *** - The door switch utilizes the input_pullup in the Photon and uses the Normally Open and COM pins. 
+\*\*(1)\*\* - Refer to the fan relay wiring diagram for details. 
+
+\*\*(2)\*\* - The door switch utilizes the input_pullup in the Photon and uses the Normally Open and COM pins. 
 
 ### Fan Relay Wiring Diagram
 
