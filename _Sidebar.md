@@ -16,6 +16,11 @@
     - [Bill of Materials](https://github.com/FirstBuild/DryAgeMeat/wiki/Bill-of-Materials)
   - [Software](https://github.com/FirstBuild/DryAgeMeat/wiki/Software)
     - [Block Diagram](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#system-block-diagram)
+    - [Components](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#component-breakdown)
+      - [Data Collection](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#data-collection)
+      - [Data Publishing](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#data-publishing)
+      - [Environ. State Management](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#environment-state-management
+)
   - [UI Interface](https://github.com/FirstBuild/DryAgeMeat/wiki/UI-Display-and-Interface)
     - [Manga Screen](https://github.com/FirstBuild/DryAgeMeat/wiki/UI-Display-and-Interface#manga-screen)
     - [Raspberry Pi 3](https://github.com/FirstBuild/DryAgeMeat/wiki/UI-Display-and-Interface#raspberry-pi-3)
