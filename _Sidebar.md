@@ -13,6 +13,7 @@
       - [Main Board](https://github.com/FirstBuild/DryAgeMeat/wiki/Logic-Controller-Electronics-Assembly#main-board-wiring-diagram)
       - [Multiplexer](https://github.com/FirstBuild/DryAgeMeat/wiki/Logic-Controller-Electronics-Assembly#multiplexer-wiring-with-peripherals)
       - [Fan Relay](https://github.com/FirstBuild/DryAgeMeat/wiki/Logic-Controller-Electronics-Assembly#fan-relay-wiring-diagram)
+    - [Bill of Materials](https://github.com/FirstBuild/DryAgeMeat/wiki/Bill-of-Materials)
   - [Software](https://github.com/FirstBuild/DryAgeMeat/wiki/Software)
     - [Block Diagram](https://github.com/FirstBuild/DryAgeMeat/wiki/Software#system-block-diagram)
   - [UI Interface](https://github.com/FirstBuild/DryAgeMeat/wiki/UI-Display-and-Interface)
