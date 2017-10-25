@@ -35,3 +35,31 @@ Environment State Management: There are three environmental variables to manage 
                                         +------------------+   +---------------+
 
 The system block diagram may be accessed [here](http://stable.ascii-flow.appspot.com/#Draw4484664420591611787/1585789023).
+
+## Component Breakdown
+
+### Data Collection
+
+Three peripheral devices are interfaced using Serial communication. Each device sends data over their respective TX lines every 500-800ms or so. The 74HC4051 multiplexer switches between each device when receiving data on the Photon's RX pin (D0). A multiplexer was used in an effort to use only one Serial port instead of two. 
+
+All the devices have their respective RX lines tied together with the Photon's TX pin (D1). This idea assumed that each device would have a serial trigger, such that the Photon would only request data when needed. However, at the time this document has been written (10/25/17), the Photon's TX line is not used. Instead, the peripheral devices sending data periodically was opted due to its simplicity. 
+
+### Data Publishing
+
+There exists a timer called dataTrasmitTimer. Every minute conditional to a nominal WiFi and Particle Cloud connection, the Particle photon would publish a dataset via a webhook. The webhook can be setup via the Particle cli or through the Particle Console Dashboard. 
+
+The format for the dataset is as follows.
+
+{
+  "pub_time": "{{PARTICLE_PUBLISHED_AT}}",
+  "hmdty": "{{hmdty_data}}",
+  "mt_tmp": "{{mt_tmp_data}}",
+  "mt_wt": "{{mt_wt_data}}",
+  "amb_tmp": "{{amb_tmp_data}}"
+}
+
+The webhook contains all the necessary information to forward the dataset under SSL encryption to API Gateway with a required API key. An API key is generated in the AWS console. Currently at the time this document has been written, there is only one key. The format of the webhook is JSON and describes properties need to be populated in the file [here](https://github.com/FirstBuild/DryAgeMeat/tree/master/webhook).
+
+For more information about how webhooks operate in the Particle ecosystem, refer to the [webhook reference manual](https://docs.particle.io/reference/webhooks/#webhook-properties).
+
+
