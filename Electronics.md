@@ -51,6 +51,8 @@ The sensor is powered at 3.3v as opposed to 5v because pin A1 on the Photon is *
 
 The library used for this functionality can be found [here](https://github.com/piettetech/PietteTech_DHT), however it should be noted that it's licensed as GPL v3.
 
+**Note:** The upper and lower bound temperature range of the sensor is 0-50C at +/- 2% accuracy. 
+
 ### Relay (Compressor)
 
 A [Grove relay](https://www.seeedstudio.com/Grove-Relay-p-769.html) is used to drive the compressor. At this time of development (10-24-17), a 'wine chiller' refrigerator was retrofitted for this prototype. It is assumed that the two wires attached to the relay terminals are to line and the compressor. This can be verified by looking at the circuit diagram shown on the refrigerator. 
