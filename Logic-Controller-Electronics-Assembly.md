@@ -74,6 +74,8 @@ To avoid confusion when comparing the wiring diagram and the pins listed in the 
 
 ## Multiplexer Wiring with Peripherals
 
+At the time of this document's creation (10/25/17), the load cells/strain gauges used for the scale are button load cells. More information concerning the part can be found [here](https://learn.sparkfun.com/tutorials/getting-started-with-load-cells). These load cells are **half bridge** Wheatstone bridges. 
+
                                TX_LINE
                                 +                                +-------------+
       +-----------+             |                                | Multiplexer |
