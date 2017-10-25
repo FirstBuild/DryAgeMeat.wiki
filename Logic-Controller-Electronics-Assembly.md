@@ -72,10 +72,7 @@ To avoid confusion when comparing the wiring diagram and the pins listed in the 
                                                               +---------+---------+
 
 
-
 ### Multiplexer Wiring with Peripherals
-
-
 
                                TX_LINE
                                 +                                +-------------+
@@ -110,8 +107,11 @@ To avoid confusion when comparing the wiring diagram and the pins listed in the 
                         RX
 
 *** (1) *** - Refer to the fan relay wiring diagram for details. 
+*** (2) *** - The door switch utilizes the input_pullup in the Photon and uses the Normally Open and COM pins. 
 
 ### Fan Relay Wiring Diagram
+
+The [following block diagram](http://stable.ascii-flow.appspot.com/#Draw6791600405368501657/258445325) depicts how the 12v fan is wired with the relay. 
 
                                                    +--------------------+
                                                    |     Particle Shield|
