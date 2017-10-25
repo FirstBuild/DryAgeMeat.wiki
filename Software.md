@@ -65,3 +65,17 @@ The webhook contains all the necessary information to forward the dataset under 
 For more information about how webhooks operate in the Particle ecosystem, refer to the [webhook reference manual](https://docs.particle.io/reference/webhooks/#webhook-properties).
 
 When API Gateway receives a POST request packaged with relevant data from Particle Cloud, the API key in the request is validated for authorization. Afterwards, the data is sent to a Lambda function, which processes the data and stores it into the corresponding DynamoDB table. 
+
+### Environment State Management
+
+**Humidity:** Although functionality has not been added, there will soon be hardware feature to increase or decrease the humidity in the refrigerator.
+
+**Ambient Temperature:** Ambient temperature is solely derived from the temperature sensor in the DHT11 part. It should be noted that the range is limited to 0-50C with +/- 2% of error. Although there are other sources of ambient temperature readings, such as the OpenScale board, the DHT11 was selected as the sole source of temperature due to its location behind the control box. 
+
+A filter has been applied to the temperature readings. The formula is as follows. 
+
+newTemperature = (oldTemperatureReading * .9) * (rawTemperatureReading * .1)
+
+Given the previous temperature, only a fraction of the new raw temperature reading is used to create the new temperature.  
+
+**Door State:** If the door is open, the compressor and fan turn off, and the LED lights turn on. If the door is closed, the compressor and fan turn on, and the LED lights turn off.
