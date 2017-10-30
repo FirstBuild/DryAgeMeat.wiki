@@ -17,3 +17,5 @@
 | Load Cells | 4 | Aliexpress | 2.49 |
 | Raspberry Pi 3 | 1 | [source](https://www.adafruit.com/product/3055?gclid=EAIaIQobChMI56Cr07GM1wIVyx-GCh0rXAk5EAAYAiAAEgL8U_D_BwE) | 35.00 |
 | Manga Screen v1 | 1 | [source](http://wiki.thing-printer.com/index.php?title=Manga_Screen) | 60.00 | 
+| 5V 4A Power Supply | 1 | [source](http://www.newark.com/triad-magnetics/wsu050-4000/ac-dc-converter-external-plug/dp/83T4306) | 14.74 | 
+| 12V 1A Power Supply | 1 | [source](http://www.newark.com/triad-magnetics/wsu120-1000-r/ac-dc-converter-external-plug/dp/83T4339) | 8.37 | 
