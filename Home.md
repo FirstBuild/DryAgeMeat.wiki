@@ -16,4 +16,7 @@ Various peripherals, such as weight sensing, temperature monitoring, and UI have
 
 - Add UVC
 - Add individual amplifier to each load cell
-- Add water atomizer
+- Add 5V 2.5W water atomizer/humidifier
+- Add fan 2, 12V 0.16A
+- Dimmable white LEDs
+- meat probe TBD
