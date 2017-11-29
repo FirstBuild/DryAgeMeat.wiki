@@ -19,7 +19,9 @@ Various peripherals, such as weight sensing, temperature monitoring, and UI have
 - Add 5V 2.5W water atomizer/humidifier
 - Add fan 2, 12V 0.16A
 - Replace DHT_11 humidity/temp sensor to DHT_22
-- Dimmable white LEDs
+- Add dimmable white LEDs
+- Add OLED display
+- Add encoder for UI operation
 - Meat probe
 - Door switch
 - Water Level Sensor (Opal water float style)
