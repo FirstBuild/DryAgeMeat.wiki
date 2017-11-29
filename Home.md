@@ -18,6 +18,7 @@ Various peripherals, such as weight sensing, temperature monitoring, and UI have
 - Add individual amplifier to each load cell
 - Add 5V 2.5W water atomizer/humidifier
 - Add fan 2, 12V 0.16A
+- Replace DHT_11 humidity/temp sensor to DHT_22
 - Dimmable white LEDs
 - Meat probe
 - Door switch
