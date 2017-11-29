@@ -15,7 +15,7 @@ Various peripherals, such as weight sensing, temperature monitoring, and UI have
 ### Prototype 2
 
 - Add UVC
-- Add individual amplifier to each load cell
+- Add two sets of 4 load cells
 - Add 5V 2.5W water atomizer/humidifier
 - Add fan 2, 12V 0.16A
 - Replace DHT_11 humidity/temp sensor to DHT_22
