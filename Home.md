@@ -19,4 +19,6 @@ Various peripherals, such as weight sensing, temperature monitoring, and UI have
 - Add 5V 2.5W water atomizer/humidifier
 - Add fan 2, 12V 0.16A
 - Dimmable white LEDs
-- meat probe TBD
+- Meat probe TBD
+- Door switch
+- Water Level Sensor (Opal water float style)
